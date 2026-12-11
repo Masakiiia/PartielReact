@@ -1,5 +1,5 @@
 import {useEffect, useState} from "react";
-import BadgeItem from "../components/badges/BadgeItem.jsx";
+import BadgeList from "../components/badges/BadgeList.jsx";
 
 export default function BadgesPage() {
     const [badges, setBadges] = useState([]);
@@ -16,7 +16,7 @@ export default function BadgesPage() {
         <>
             <main>
                 <h1>Mes Badges</h1>
-                <BadgeItem badges={badges} userBadges={userBadges} />
+                <BadgeList badges={badges} userBadges={userBadges} />
             </main>
         </>
     )

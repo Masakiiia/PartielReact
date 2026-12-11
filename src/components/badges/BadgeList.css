@@ -1,0 +1,13 @@
+.badge-list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px;
+}
+
+@media only screen and (max-width: 600px) {
+    .badge-list{
+        flex-direction: column;
+    }
+}

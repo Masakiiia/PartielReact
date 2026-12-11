@@ -1,5 +1,4 @@
 import {useEffect, useState} from "react";
-import DefiList from "../components/defis/DefiList.jsx";
 import DefiCard from "../components/defis/DefiCard.jsx";
 
 export default function HomePage({profilActif, profils}) {
@@ -18,9 +17,8 @@ export default function HomePage({profilActif, profils}) {
     return (
         <main>
             <h1>Mon tableau de bord</h1>
-            <p>Espace : {profilActif}</p>
                 <section>
-                    <h2>Bienvenue </h2>
+                    <h2>Bonjour {profilActif}</h2>
                     <div className="compteurs">
                         <article>
                             <h3>Mes defis</h3>

@@ -1,10 +1,10 @@
-export default function DefiFilter({difficulty, onDifficultyChange}) {
+export default function DefiFilter({defis, onDifficultyChange}) {
     return (
         <div className="controls">
             <label htmlFor="difficulty">Difficulté</label>
             <select
                 id="difficulty"
-                value={difficulty}
+                value={defis}
                 onChange={(e) => onDifficultyChange(e.target.value)}
             >
                 <option value="Toutes">Toutes</option>

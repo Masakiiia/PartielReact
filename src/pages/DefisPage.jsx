@@ -14,7 +14,7 @@ export default function DefisPage() {
     return (
         <>
             <main>
-                <h1>Mes Defis</h1>
+                <h1>Mes Défis</h1>
                 <DefiFilter difficulty={defis} onDifficultyChange={setDifficulty} />
                 <DefiList defis={filteredDefis} />
             </main>
